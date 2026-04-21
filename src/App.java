@@ -1,6 +1,7 @@
 public class App {
     public static void main(String[] args) throws Exception {
         metodoBurbuja();
+        metodoBurbujaAvanzado();
     }
 
     public static void metodoBurbuja() {
@@ -12,6 +13,19 @@ public class App {
         metodoBurbuja.imprimirArreglo();
         metodoBurbuja.ordenarDescendente();
         metodoBurbuja.imprimirArreglo();
+    }
+
+    public static void metodoBurbujaAvanzado() {
+        System.out.println("Metodo de ordenamiento burbuja");
+        int[] arreglo = new int[] {50,5,20,30,0,-10,15};
+
+        MetodoBurbujaAvanzado mBurbujaAvanzado = new MetodoBurbujaAvanzado(arreglo);
+        mBurbujaAvanzado.imprimirArreglo();
+        mBurbujaAvanzado.sort(true);
+        mBurbujaAvanzado.imprimirArreglo();
+        mBurbujaAvanzado.sort(false);
+        mBurbujaAvanzado.imprimirArreglo();
+
     }
 
 }
