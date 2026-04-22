@@ -2,6 +2,7 @@ public class App {
     public static void main(String[] args) throws Exception {
         metodoBurbuja();
         metodoBurbujaAvanzado();
+        runSeleccion();
     }
 
     public static void metodoBurbuja() {
@@ -28,4 +29,15 @@ public class App {
 
     }
 
+    public static void runSeleccion(){
+         // INSTANCIAR CLASE SELECCION
+       MetodoSeleccion mSeleccion = new MetodoSeleccion();
+       int[] arr = new int [] {1, 10, 7, 9, 0, 1, 3,4};
+        
+       mSeleccion.imprimirArreglo(arr);
+       mSeleccion.sort(arr);
+       mSeleccion.imprimirArreglo(arr);
+       mSeleccion.sortDes(arr);
+       mSeleccion.imprimirArreglo(arr);
+    }
 }
