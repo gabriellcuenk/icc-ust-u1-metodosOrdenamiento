@@ -19,3 +19,11 @@ Cree la clase `MetodoBurbuja` que implementa metodo de ordenamiento ascendente, 
 ### Descripción:
 
 Cree la clase `MetodoBurbujaAvanzado` que implementa el metodo de ordenamiento burbuja con la capacidad de ordenar un arreglo de forma mas optimizada tanto en forma ascendente como descendente, según el parámetro indicado. Además, la clase incluye un método para imprimir los elementos del arreglo de manera ordenada en consola.
+## Practica 1.3 Metodo Seleccion
+
+### Fecha: 2026-04-22
+
+### Descripción:
+
+Cree la clase `MetodoSeleccion` que implementa el metodo de ordenamiento de seleccion con la capacidad de ordenar un arreglo de forma mas optimizada tanto en forma ascendente como descendente, según el parámetro indicado. Además, la clase incluye un método para imprimir los elementos del arreglo de manera ordenada en consola.
+
